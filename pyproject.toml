@@ -1,0 +1,11 @@
+[project]
+name = "yoga-routine-generator"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "pandas>=2.0.3",
+    "plotly>=6.8.0",
+    "streamlit>=1.40.1",
+]
